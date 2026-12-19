@@ -1,0 +1,25 @@
+quantity,value
+bump normalization,101.5416087137
+bump centered second moment,0.0116855677
+"shifted seed, a=0.001, degree 511",2.6940301938
+degree 8191: deficit at a=1e-6 from spectral limit,0.0016379389
+Fejer asymptotic coefficient,1.1463183365
+six Weyl operators: CHSH=2 crossover,0.0430774160
+degree 9: CHSH=2 crossover,0.0679715321
+degree 63: CHSH=2 crossover,0.1153575767
+L=256: spectral deficit,0.0266593792
+L=256: deficit / (log L / L),1.2307633345
+L=512: spectral deficit,0.0148658265
+L=512: deficit / (log L / L),1.2200877076
+L=1024: spectral deficit,0.0082044441
+L=1024: deficit / (log L / L),1.2120587041
+L=2048: spectral deficit,0.0044889712
+L=2048: deficit / (log L / L),1.2057537653
+L=4096: spectral deficit,0.0024381360
+L=4096: deficit / (log L / L),1.2006354456
+2 harmonics: sum of squared coefficients,1.3739387691
+2 harmonics: spectral CHSH limit,1.9430428412
+3 harmonics: sum of squared coefficients,1.5471539478
+3 harmonics: spectral CHSH limit,2.1880060960
+Two-harmonic scan: CHSH maximum,1.9430097324
+Two-harmonic scan: width at maximum,0.0000100000
